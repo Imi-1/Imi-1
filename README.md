@@ -13,8 +13,8 @@ Business Informatics student at **Óbuda University** in Budapest, with a Softwa
 | Project | What I built | Stack |
 |---|---|---|
 | **[imreborsos.com](https://imreborsos.com)** | Bilingual (HU/EN) portfolio with an interactive Budapest skyline, light/dark themes, and edge geolocation middleware | HTML, CSS, JavaScript, Cloudflare Pages |
-| **[Re-store](https://re-store.hu/webaruhaz-apple-termekek)** | Storefront redesign for an Apple webshop with direct colour & storage selectors on product cards, shipped via GitHub PR reviews | Shoprenter, Twig, SCSS, GitHub |
 | **[Regina-betűk](https://reginabetuk.hu/)** | Redesigned website, online book ordering flow, interactive previews, downloadable worksheets, and an internal email template tool | HTML, CSS, JavaScript, PHP, Playwright |
+| **[Re-store](https://re-store.hu/webaruhaz-apple-termekek)** | Storefront redesign for an Apple webshop with direct colour & storage selectors on product cards, shipped via GitHub PR reviews | Shoprenter, Twig, SCSS, GitHub |
 | **[Car Service Booking App](https://github.com/Balintka988/Vizsgaremek)** | Frontend UI and appointment-booking flow for a two-person capstone project, backed by end-to-end tests | React, TypeScript, Tailwind CSS, MUI, Cypress |
 
 ---
